@@ -41,6 +41,17 @@
   body { font-family: 'Manrope', system-ui, sans-serif; color: #12101a; }
   * { box-sizing: border-box; }
   a:hover { opacity: 0.88; }
+  /* WordPress article body styles */
+  [data-wp-body] h2 { font-family: 'Manrope', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: -0.025em; margin: 36px 0 14px; color: #12101a; line-height: 1.2; }
+  [data-wp-body] h3 { font-size: 20px; font-weight: 700; margin: 28px 0 10px; color: #12101a; }
+  [data-wp-body] p  { font-size: 17px; line-height: 1.75; color: #12101a; margin: 0 0 18px; }
+  [data-wp-body] ul, [data-wp-body] ol { padding-left: 0; list-style: none; margin: 4px 0 22px; display: flex; flex-direction: column; gap: 10px; }
+  [data-wp-body] li { font-size: 16.5px; line-height: 1.65; color: #12101a; padding-left: 22px; position: relative; }
+  [data-wp-body] li::before { content: '•'; color: #5a1f99; position: absolute; left: 0; font-size: 18px; line-height: 1.5; }
+  [data-wp-body] a  { color: #5a1f99; text-decoration: none; border-bottom: 1px solid #5a1f9944; }
+  [data-wp-body] a:hover { border-bottom-color: #5a1f99; }
+  [data-wp-body] strong { font-weight: 700; }
+
   summary::-webkit-details-marker { display: none; }
 </style>
 
